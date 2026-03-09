@@ -87,7 +87,7 @@ Vehículo y conductor son clases simples para que Main pueda centrarse en la ló
 *   `lista_vehiculos`
 *   `lista_conductores`
 
-Esto permite recorrer, validar, asignar y mostrar fácilmente la información introducida por el usuario.    [\[campusunie...epoint.com\]](https://campusunie-my.sharepoint.com/personal/agimenovaillo_student_universidadunie_com/Documents/Archivos%20de%20chat%20de%20Microsoft%C2%A0Copilot/Main.java)
+Esto permite recorrer, validar, asignar y mostrar fácilmente la información introducida por el usuario.   
 
 ### Validación manual para evitar duplicados
 
